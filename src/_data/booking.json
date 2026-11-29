@@ -1,6 +1,6 @@
 {
-  "live": false,
-  "paymentUrl": "",
+  "live": true,
+  "paymentUrl": "https://book.stripe.com/6oU14nfAy9MGcxLgwbefC05",
   "price": "$350",
   "currency": "AUD",
   "duration": "60 minutes",
