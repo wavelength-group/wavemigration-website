@@ -26,6 +26,12 @@ permalink: /book-a-consultation/index.html
   .scope{margin-top:12px;background:var(--surface);border:1px solid var(--line-strong);border-left:4px solid var(--spark);border-radius:16px;padding:26px 28px;display:grid;gap:12px}
   .scope h2{font-size:20px;margin:0}
   .scope p{color:var(--muted);font-size:15.5px}
+  .terms{margin-top:34px;display:grid;gap:12px}
+  .terms h2{margin:0}
+  .terms h3{font-size:17px;margin:10px 0 0;color:var(--ink)}
+  .terms p,.terms li{color:var(--muted);font-size:15.5px}
+  .terms ul{margin:0;padding-left:1.15em;display:grid;gap:6px}
+  .bk-card .credit{margin-top:10px;font-size:13.5px;color:var(--spark);font-weight:700}
   @media (max-width:920px){.bk-grid{grid-template-columns:1fr}.bk-card{position:static}}
 </style>
   <section class="page-head">
@@ -44,6 +50,7 @@ permalink: /book-a-consultation/index.html
           <li>Your eligibility for temporary and/or permanent Australian visa pathways</li>
           <li>Advice on the most appropriate visa pathway for you</li>
           <li>Delivered by one of our <a href="/about/#team">registered migration agents</a></li>
+          <li>If you go ahead with us, the {{ booking.price }} fee is deducted from your professional fees</li>
         </ul>
 
         <h2>How it works</h2>
@@ -67,6 +74,35 @@ permalink: /book-a-consultation/index.html
           <p>If you have not yet obtained, or assessed your eligibility for, professional registration or suitable employment, you may wish to seek registration and recruitment advice before booking a migration consultation.</p>
           <p>Our migration consultation focuses exclusively on Australian visa eligibility and migration pathways.</p>
         </div>
+
+        <div class="terms" id="booking-terms">
+          <h2>Booking terms</h2>
+          <p>By booking a consultation, you agree to these terms.</p>
+          <h3>Your consultation</h3>
+          <ul>
+            <li>Your consultation is provided by a registered migration agent (MARN shown on our <a href="/about/#team">team page</a>). Our agents are bound by the <a href="https://www.mara.gov.au/tools-for-agents-subsite/Files/code-of-conduct-march-2022.pdf" target="_blank" rel="noopener">Code of Conduct for registered migration agents</a>.</li>
+            <li>The consultation covers the matters described above and is subject to the scope notice on this page.</li>
+            <li>Advice is based on the information you provide and the law and policy at the time of the consultation.</li>
+          </ul>
+          <h3>Fees and payment</h3>
+          <ul>
+            <li>The fee is {{ booking.price }} {{ booking.currency }}. It includes GST for clients in Australia. No GST applies for clients outside Australia.</li>
+            <li>Payment is required before your appointment is confirmed. You will receive a tax invoice and receipt.</li>
+            <li>If you engage us for related registration or migration work after your consultation, the {{ booking.price }} fee is deducted from your professional fees for that work. Government and third-party charges are not included.</li>
+          </ul>
+          <h3>Rescheduling and cancellation</h3>
+          <ul>
+            <li>You can reschedule free of charge up to 24 hours before your appointment by emailing <a href="mailto:rms@wave.com.au">rms@wave.com.au</a>. We confirm appointment times in your own time zone.</li>
+            <li>Cancel 24 hours or more before your appointment for a full refund.</li>
+            <li>Cancellations within 24 hours of the appointment, and missed appointments, are not refundable. We may offer one rescheduled appointment at our discretion in exceptional circumstances.</li>
+            <li>If we need to cancel or move your appointment, you can choose a new time or a full refund.</li>
+            <li>The fee is not refundable once the consultation has taken place.</li>
+            <li>Refunds are paid to the card used for payment, usually within 5 to 10 business days.</li>
+          </ul>
+          <h3>Your information</h3>
+          <p>We use the details you provide only to arrange and deliver your consultation and any work you engage us for.</p>
+          <p>Nothing in these terms limits your rights under the Australian Consumer Law. Wavelength Migration Services is a business name of Wavelength International Pty Limited (ABN 95 092 071 693).</p>
+        </div>
       </div>
 
       <aside class="bk-card">
@@ -74,6 +110,7 @@ permalink: /book-a-consultation/index.html
         <h2>One-on-one with a registered migration agent</h2>
         <div class="price"><b>{{ booking.price }}</b><span>{{ booking.currency }}</span></div>
         <div class="gst">{{ booking.gstNote }}</div>
+        <div class="credit">{{ booking.creditNote }}</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{{ booking.duration }}</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg>By video call</li>
@@ -82,10 +119,10 @@ permalink: /book-a-consultation/index.html
         </ul>
         {%- if booking.live and booking.paymentUrl %}
         <a href="{{ booking.paymentUrl }}" class="btn btn-primary">Book and pay</a>
-        <p class="note">Secure card payment via Stripe.</p>
+        <p class="note">Secure card payment via Stripe. See our <a href="#booking-terms">booking terms</a>.</p>
         {%- else %}
         <a href="/contact/?consult=1" class="btn btn-primary">Request a consultation</a>
-        <p class="note">Online booking is coming soon. Request a consultation and we&rsquo;ll send you a secure payment link.</p>
+        <p class="note">Online booking is coming soon. Request a consultation and we&rsquo;ll send you a secure payment link. See our <a href="#booking-terms">booking terms</a>.</p>
         {%- endif %}
       </aside>
     </div>

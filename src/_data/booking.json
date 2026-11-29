@@ -4,5 +4,6 @@
   "price": "$350",
   "currency": "AUD",
   "duration": "60 minutes",
-  "gstNote": "No GST for clients outside Australia"
+  "gstNote": "Includes GST for clients in Australia. No GST for clients outside Australia.",
+  "creditNote": "Deducted from your professional fees if you go ahead with us"
 }
