@@ -11,8 +11,12 @@ layout: page.njk
       <p class="hero-eyebrow eyebrow">Wavelength Migration Services</p>
       <h1>Healthcare talent across borders, <span class="accent">without the regulatory friction</span></h1>
       <p class="sub">The specialist regulatory and migration partner for Australia and New Zealand&rsquo;s health sector. Our in-house team guides employers through large-scale recruitment projects and helps international medical graduates (IMGs) and health professionals secure their registration and visa with certainty.</p>
+      <div class="hero-cta">
+        <a href="/book-a-consultation/" class="btn btn-primary">Book a visa consultation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="/contact/" class="btn btn-ghost">Make an enquiry</a>
+      </div>
       <div class="hero-meta">
-        <div class="item"><div class="n">100%</div><div class="l">compliance with regulatory &amp; migration requirements</div></div>
+        <div class="item"><div class="n">AU &amp; NZ</div><div class="l">registration, Medicare and visas handled by one team</div></div>
         <div class="item"><div class="n">110+</div><div class="l">nomination applications delivered on a single project</div></div>
         <div class="item"><div class="n">Since 1999</div><div class="l">helping health services recruit internationally</div></div>
       </div>
@@ -28,11 +32,38 @@ layout: page.njk
 
   <!-- IN-HOUSE -->
   <section class="band">
-    <div class="wrap">
+    <div class="wrap roof">
       <div class="sec-head">
         <p class="eyebrow">One in-house team</p>
         <h2>Registration and visa, under one roof</h2>
-        <p>Moving countries is complex enough without being passed between different providers. At Wavelength Migration Services, your regulatory consultant and your MARA-registered migration agent work side by side in the same team. Your registration, Medicare and visa applications progress in parallel, and you always have one point of contact who knows exactly where things stand.</p>
+        <p>Moving countries is complex enough without being passed between different providers. At Wavelength Migration Services, your regulatory consultant and your registered migration agent work side by side in the same team. Your registration, Medicare and visa applications progress in parallel, and you always have one point of contact who knows exactly where things stand.</p>
+      </div>
+      <div class="tracks reveal" aria-label="Registration, Medicare and visa applications run in parallel">
+        <div class="tracks-head">Your applications, running in parallel</div>
+        <div class="track"><div class="tl"><b>Registration</b><span>AHPRA, MCNZ and specialist colleges</span></div><div class="bar"><i style="--w:92%"></i></div></div>
+        <div class="track"><div class="tl"><b>Visa</b><span>Skills in Demand (482), ENS (186) and family</span></div><div class="bar"><i style="--w:78%"></i></div></div>
+        <div class="track"><div class="tl"><b>Medicare</b><span>Provider numbers and section 19AB</span></div><div class="bar"><i style="--w:64%"></i></div></div>
+        <div class="tracks-foot"><span class="dot"></span>One point of contact &middot; One team &middot; One timeline to your start date</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM STRIP -->
+  <section class="team-strip-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Meet the team</p>
+        <h2>The people who manage your case</h2>
+        <p>Registration specialists and registered migration agents, working together on every file.</p>
+      </div>
+      <div class="team-strip">
+{%- for p in team.members %}
+        <a class="tm reveal" href="/about/#team">
+          <img src="{{ p.photo }}" alt="{{ p.name }}" loading="lazy" decoding="async">
+          <span class="tm-name">{{ p.name }}</span>
+          <span class="tm-role">{{ p.role }}</span>
+        </a>
+{%- endfor %}
       </div>
     </div>
   </section>
@@ -52,6 +83,22 @@ layout: page.njk
         <div class="step reveal"><div class="num">4</div><h4>Lodge your visa</h4><p>Our registered migration agents manage your Skills in Demand (subclass 482), Employer Nomination Scheme (subclass 186) or other visa, including visas for eligible family members.</p></div>
         <div class="step reveal"><div class="num">5</div><h4>Set up Medicare</h4><p>You&rsquo;ll generally need a provider number for each practice location. We manage the application and advise on any restrictions or exemptions, including section 19AB.</p></div>
       </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="band home-tst">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What our clients say</p>
+        <h2>Doctors and employers, in their own words</h2>
+      </div>
+      <div class="tst-grid">
+{%- for i in [1, 0, 10] %}{% set t = testimonials.items[i] %}
+        <figure class="tst">{% if t.date or t.source %}<div class="date">{{ t.date }}{% if t.date and t.source %} &middot; {% endif %}{{ t.source }}</div>{% endif %}<blockquote>&ldquo;{{ t.quote }}&rdquo;</blockquote><figcaption class="by"><span class="who">{{ t.name }}</span>{% if t.consultant %}<span class="for">for {{ t.consultant }}</span>{% endif %}</figcaption></figure>
+{%- endfor %}
+      </div>
+      <p class="tst-more"><a href="/about/#testimonials">Read more reviews &rarr;</a></p>
     </div>
   </section>
 
