@@ -90,7 +90,7 @@ layout: page.njk
       </div>
       <div class="tst-grid">
 {%- for i in [1, 0, 10] %}{% set t = testimonials.items[i] %}
-        <figure class="tst">{% if t.date or t.source %}<div class="date">{{ t.date }}{% if t.date and t.source %} &middot; {% endif %}{{ t.source }}</div>{% endif %}<blockquote>&ldquo;{{ t.quote }}&rdquo;</blockquote><figcaption class="by"><span class="who">{{ t.name }}</span>{% if t.consultant %}<span class="for">for {{ t.consultant }}</span>{% endif %}</figcaption></figure>
+        <figure class="tst">{% if t.date or t.source %}<div class="date">{{ t.date }}{% if t.date and t.source %} &middot; {% endif %}{{ t.source }}</div>{% endif %}{% if t.stars %}<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>{% endif %}<blockquote>&ldquo;{{ t.quote }}&rdquo;</blockquote><figcaption class="by"><span class="who">{{ t.name }}</span>{% if t.consultant %}<span class="for">for {{ t.consultant }}</span>{% endif %}</figcaption></figure>
 {%- endfor %}
       </div>
       <p class="tst-more"><a href="/about/#testimonials">Read more reviews &rarr;</a></p>
