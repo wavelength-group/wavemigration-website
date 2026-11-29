@@ -50,9 +50,6 @@
   .tile .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--teal-ink);font-size:15px}
   .tile .go svg{width:16px;height:16px;transition:transform .2s}
   .tile:hover .go svg{transform:translateX(3px)}
-  .tile.tile-visa .t-icon{color:var(--spark)}
-  .tile.tile-visa .go{color:var(--spark)}
-  .tile.tile-visa:hover{border-color:var(--spark)}
   .paths-head{margin-bottom:26px}
   .tiles.tiles-standalone{margin-top:8px}
 
@@ -152,4 +149,33 @@
     .cta-band{padding:32px 24px}
     .exp-strip{grid-template-columns:1fr}
   }
+</style>
+
+<style>
+  /* homepage: hero buttons */
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  /* homepage: registration and visa in parallel */
+  .roof{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
+  .roof .sec-head{margin-bottom:0}
+  .tracks{background:var(--bg);border:1px solid var(--line-strong);border-radius:20px;padding:28px 28px 22px;box-shadow:var(--shadow-lg)}
+  .tracks-head{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:20px}
+  .track{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+  .track .tl b{display:block;font-size:16px;color:var(--ink)}
+  .track .tl span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.4}
+  .track .bar{height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+  .track .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal-deep),var(--teal));transition:width 1.4s ease .2s}
+  .tracks.in .track .bar i{width:var(--w)}
+  .tracks-foot{display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--teal-ink)}
+  .tracks-foot .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);flex:none}
+  /* homepage: team strip */
+  .team-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+  .tm{display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 14px 22px;background:var(--surface);border:1px solid var(--line);border-radius:18px;color:var(--ink);transition:transform .2s ease,border-color .2s ease}
+  .tm:hover{transform:translateY(-3px);border-color:var(--teal);text-decoration:none}
+  .tm img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:var(--surface-2)}
+  .tm-name{font-weight:700;font-size:16px;margin-top:14px;line-height:1.25}
+  .tm-role{font-size:12.5px;color:var(--teal-ink);font-weight:600;margin-top:6px;line-height:1.4}
+  /* homepage: testimonials */
+  .home-tst .tst-more{margin-top:6px;font-weight:700}
+  @media (max-width:980px){.roof{grid-template-columns:1fr;gap:36px}.team-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:560px){.team-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.track{grid-template-columns:1fr;gap:10px}.hero-cta .btn{flex:1 1 100%}}
 </style>
