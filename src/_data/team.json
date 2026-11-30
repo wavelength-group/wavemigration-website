@@ -1,15 +1,6 @@
 {
   "leaders": [
     {
-      "name": "Dr John Bethell",
-      "role": "Co-founder & Director, Wavelength Group",
-      "photo": "https://img1.wsimg.com/isteam/ip/d5b23e17-2cd7-4b10-910b-334d33738ae5/Screenshot%202026-08-07%20at%209.48.55%E2%80%AFpm.png/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:90",
-      "bio": "A UK-trained medical doctor, John worked in hospital medicine and psychiatry before moving into healthcare workforce in the 1990s. He co-founded Wavelength in 1999 and has spent more than 25 years helping Australian health services recruit and register international doctors.\n\nJohn sets the group's strategic direction and leads Ccentric, its executive search business for healthcare leadership and board appointments.",
-      "email": "john@wavepeople.com",
-      "phone": "",
-      "linkedin": "https://www.linkedin.com/in/johnbethell/"
-    },
-    {
       "name": "Claire Ponsford",
       "role": "Co-founder & Chair, Wavelength Group",
       "photo": "https://img1.wsimg.com/isteam/ip/d5b23e17-2cd7-4b10-910b-334d33738ae5/Screenshot%202026-08-07%20at%2010.22.47%E2%80%AFpm.png/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:90",
@@ -17,6 +8,15 @@
       "email": "claire@wavepeople.com",
       "phone": "",
       "linkedin": "https://www.linkedin.com/in/claire-ponsford-70221a4/"
+    },
+    {
+      "name": "Dr John Bethell",
+      "role": "Co-founder & Director, Wavelength Group",
+      "photo": "https://img1.wsimg.com/isteam/ip/d5b23e17-2cd7-4b10-910b-334d33738ae5/Screenshot%202026-08-07%20at%209.48.55%E2%80%AFpm.png/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:90",
+      "bio": "A UK-trained medical doctor, John worked in hospital medicine and psychiatry before moving into healthcare workforce in the 1990s. He co-founded Wavelength in 1999 and has spent more than 25 years helping Australian health services recruit and register international doctors.\n\nJohn sets the group's strategic direction and leads Ccentric, its executive search business for healthcare leadership and board appointments.",
+      "email": "john@wavepeople.com",
+      "phone": "",
+      "linkedin": "https://www.linkedin.com/in/johnbethell/"
     }
   ],
   "members": [
@@ -27,7 +27,8 @@
       "bio": "Elinor leads the Wavelength Migration Services team, bringing together regulatory consultants and registered migration agents to deliver registration, Medicare and visa outcomes for employers and practitioners alike.",
       "email": "efaulkner@wave.com.au",
       "phone": "",
-      "linkedin": "https://www.linkedin.com/in/elinor-faulkner-777a29210/"
+      "linkedin": "https://www.linkedin.com/in/elinor-faulkner-777a29210/",
+      "lead": true
     },
     {
       "name": "Alexandra Graham",

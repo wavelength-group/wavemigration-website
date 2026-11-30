@@ -29,33 +29,40 @@ permalink: /about/index.html
     </div>
   </section>
 
-  <section id="team" style="padding-top:24px">
+  <section id="leadership" style="padding-top:24px;padding-bottom:0">
+    <style>
+      .team.lead3{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .team.lead3 .person{flex-direction:column;gap:18px}
+      .team.lead3 .pphoto{filter:grayscale(1)}
+      @media (max-width:920px){.team.lead3{grid-template-columns:1fr}}
+    </style>
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="eyebrow">Leadership</p>
+        <h2>Who leads Wavelength Migration Services</h2>
+        <p>Wavelength Migration Services is led by Elinor Faulkner and backed by Wavelength Group&rsquo;s founders, Claire Ponsford and Dr John Bethell, who established the group in 1999 to give Australian health services an ethical, specialist workforce partner.</p>
+      </div>
+      <div class="team lead3">
+{%- for p in team.leaders %}
+{% include "person-card.njk" %}
+{%- endfor %}
+{%- for p in team.members %}{% if p.lead %}
+{% include "person-card.njk" %}
+{%- endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section id="team" style="padding-top:72px">
     <div class="wrap">
       <div class="sec-head" style="margin-bottom:0">
         <p class="eyebrow">Meet our team</p>
         <h2>The people who manage your case</h2>
       </div>
       <div class="team">
-{%- for p in team.members %}
+{%- for p in team.members %}{% if not p.lead %}
 {% include "person-card.njk" %}
-{%- endfor %}
-      </div>
-    </div>
-  </section>
-
-
-  <section id="leadership" style="padding-top:0">
-    <style>#leadership .pphoto{filter:grayscale(1)}</style>
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:0">
-        <p class="eyebrow">Leadership</p>
-        <h2>Backed by Wavelength Group&rsquo;s founders</h2>
-        <p>Wavelength Migration Services is part of Wavelength Group, founded in 1999 by Dr John Bethell and Claire Ponsford to give Australian health services an ethical, specialist workforce partner. More than 25 years on, they still lead the group together.</p>
-      </div>
-      <div class="team">
-{%- for p in team.leaders %}
-{% include "person-card.njk" %}
-{%- endfor %}
+{%- endif %}{% endfor %}
       </div>
     </div>
   </section>
