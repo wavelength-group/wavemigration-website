@@ -9,6 +9,9 @@ eleventyComputed:
   title: "{{ svc.title }}"
   description: "{{ svc.summary }}"
 ---
+  {%- if svc.slug == "specialist-college-applications" %}
+{% include "college-body.njk" %}
+  {%- else %}
   <section class="page-head">
     <div class="wrap">
       <p class="crumbs"><a href="/services/">Our services</a> &nbsp;/&nbsp; {{ svc.title }}</p>
@@ -50,6 +53,7 @@ eleventyComputed:
       </aside>
     </div>
   </section>
+  {%- endif %}
   {%- if svc.slug == "australian-visas-migration" %}
   <section style="padding-top:0">
     <div class="wrap">{% include "consult-box.njk" %}</div>
