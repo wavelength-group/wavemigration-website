@@ -1,9 +1,9 @@
 {
   "live": true,
-  "paymentUrl": "https://book.stripe.com/6oU14nfAy9MGcxLgwbefC05",
-  "price": "$350",
+  "paymentUrl": "https://book.stripe.com/eVqbJ1age6Au2Xb1BhefC06",
+  "price": "$350 + GST",
   "currency": "AUD",
   "duration": "60 minutes",
-  "gstNote": "Includes GST for clients in Australia. No GST for clients outside Australia.",
+  "gstNote": "GST of $35 applies for clients in Australia ($385 total). No GST for clients outside Australia.",
   "creditNote": "Deducted from your professional fees if you go ahead with us"
 }
