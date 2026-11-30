@@ -1,4 +1,24 @@
 {
+  "leaders": [
+    {
+      "name": "Dr John Bethell",
+      "role": "Co-founder & Director, Wavelength Group",
+      "photo": "https://img1.wsimg.com/isteam/ip/d5b23e17-2cd7-4b10-910b-334d33738ae5/Screenshot%202026-08-07%20at%209.48.55%E2%80%AFpm.png/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:90",
+      "bio": "A UK-trained medical doctor, John worked in hospital medicine and psychiatry before moving into healthcare workforce in the 1990s. He co-founded Wavelength in 1999 and has spent more than 25 years helping Australian health services recruit and register international doctors.\n\nJohn sets the group's strategic direction and leads Ccentric, its executive search business for healthcare leadership and board appointments.",
+      "email": "john@wavepeople.com",
+      "phone": "",
+      "linkedin": ""
+    },
+    {
+      "name": "Claire Ponsford",
+      "role": "Co-founder & Chair, Wavelength Group",
+      "photo": "https://img1.wsimg.com/isteam/ip/d5b23e17-2cd7-4b10-910b-334d33738ae5/Screenshot%202026-08-07%20at%2010.22.47%E2%80%AFpm.png/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:90",
+      "bio": "Born in Wales, Claire brings a strong healthcare human resources background, including executive leadership experience with a large regional health service in the UK. She co-founded Wavelength in 1999.\n\nClaire chairs the Wavelength board, sits on a number of other boards and represents the group as an industry leader in healthcare workforce.",
+      "email": "",
+      "phone": "",
+      "linkedin": ""
+    }
+  ],
   "members": [
     {
       "name": "Elinor Faulkner",
