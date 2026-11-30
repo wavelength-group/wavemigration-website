@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
-<title>{{ title }} | Wavelength Migration Services</title>
-<meta name="description" content="{{ summary }}">
+<title>{% if seoTitle %}{{ seoTitle }}{% else %}{{ title }} | Wavelength Migration Services{% endif %}</title>
+<meta name="description" content="{{ description or summary }}">
 <link rel="canonical" href="https://wavemigrationservices.com{{ page.url }}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{{ title }}">
-<meta property="og:description" content="{{ summary }}">
+<meta property="og:description" content="{{ description or summary }}">
 <meta property="og:url" content="https://wavemigrationservices.com{{ page.url }}">
-{% if image %}<meta property="og:image" content="{{ image }}">{% endif %}
+<meta property="og:image" content="{{ image or 'https://wavemigrationservices.com/assets/img/og-share.png' }}">
+<meta name="twitter:card" content="summary_large_image">
 {% include "head.njk" %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"description":{{ summary | dump | safe }},"datePublished":"{{ page.date | isoDate }}","author":{"@type":"Organization","name":{{ (author or "Wavelength Migration Services") | dump | safe }}},"publisher":{"@type":"Organization","name":"Wavelength Migration Services"},"mainEntityOfPage":"https://wavemigrationservices.com{{ page.url }}"}

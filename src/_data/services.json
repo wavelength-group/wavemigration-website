@@ -58,7 +58,8 @@
             "Your dedicated regulatory consultant confirms your pathway, prepares and reviews your application, coordinates every supporting document and manages any requests from AHPRA or the college, so your registration keeps moving and your start date holds."
           ]
         }
-      ]
+      ],
+      "metaDescription": "AHPRA and Medical Board of Australia registration for international medical graduates, from pathway assessment and verification to approval."
     },
     {
       "slug": "new-zealand-medical-registration",
@@ -91,7 +92,8 @@
             "We identify the right registration pathway, prepare and review your application, coordinate your supporting documents and keep you updated until registration is approved, with the same dedicated support we provide for Australian registration."
           ]
         }
-      ]
+      ],
+      "metaDescription": "Medical Council of New Zealand registration for international doctors, including vocational, provisional general and locum tenens applications."
     },
     {
       "slug": "specialist-college-applications",
@@ -134,7 +136,8 @@
             "College applications are detailed and time-consuming. Our regulatory team prepares and reviews your application, coordinates supporting evidence and keeps your registration, Medicare and visa steps moving at the same time."
           ]
         }
-      ]
+      ],
+      "metaDescription": "Specialist college assessments for international medical graduates, including the RACGP PEP Specialist pathway, FSP and Area of Need applications."
     },
     {
       "slug": "medicare-provider-numbers",
@@ -182,7 +185,8 @@
             "We confirm your eligibility, check the location and DPA or DWS status of your role, prepare the provider and prescriber number applications, request any employer support letters and lodge exemption applications where needed."
           ]
         }
-      ]
+      ],
+      "metaDescription": "Medicare provider and prescriber numbers, section 19AB exemptions and DPA or DWS advice for international doctors starting work in Australia."
     },
     {
       "slug": "australian-visas-migration",
@@ -232,7 +236,8 @@
             "Our MARA-registered migration agents assess your options, prepare and lodge sponsorship, nomination and visa applications, and keep employers and doctors updated at every stage. Our services are also available to employers who have sourced their own doctor."
           ]
         }
-      ]
+      ],
+      "metaDescription": "Skills in Demand (482) and Employer Nomination Scheme (186) visas for doctors, health professionals and their families, managed by MARA-registered agents."
     },
     {
       "slug": "nurses-other-professions",
@@ -264,7 +269,8 @@
             "If you are an internationally qualified sonographer looking to work in Australia, you may need to do an ASMIRT assessment and then obtain ASAR accreditation. Our consultants can help you navigate these pathways."
           ]
         }
-      ]
+      ],
+      "metaDescription": "AHPRA registration for nurses, midwives, medical radiation practitioners and sonographers, including NMBA and Medical Radiation Practice Board applications."
     }
   ]
 }

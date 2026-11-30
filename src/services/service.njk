@@ -7,7 +7,7 @@ pagination:
 permalink: "/services/{{ svc.slug }}/index.html"
 eleventyComputed:
   title: "{{ svc.title }}"
-  description: "{{ svc.summary }}"
+  description: "{{ svc.metaDescription or svc.summary }}"
 ---
   {%- if svc.slug == "specialist-college-applications" %}
 {% include "college-body.njk" %}

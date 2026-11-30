@@ -2,6 +2,8 @@
 title: "Healthcare 482 visas move to the front of the queue, onshore or offshore"
 date: 2026-11-05
 author: Wavelength Migration Services
+seoTitle: "Healthcare 482 Visas Get Top Priority | Wavelength Migration"
+description: "Healthcare Skills in Demand (482) visa applications now get the highest processing priority, onshore or offshore. What it means for doctors and employers."
 summary: "Healthcare Skills in Demand (subclass 482) applications now sit in the highest processing priority group, wherever the applicant is when they lodge. Here's what that means for doctors and the health services employing them."
 ---
 Good news for hospitals, practices and international doctors: healthcare applications for the Skills in Demand visa (subclass 482) will now be given the highest processing priority, and it no longer matters if the doctor lodges from Australia or from abroad.
