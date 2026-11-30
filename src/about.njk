@@ -29,22 +29,7 @@ permalink: /about/index.html
     </div>
   </section>
 
-  <section id="leadership" style="padding-top:24px;padding-bottom:24px">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:0">
-        <p class="eyebrow">Leadership</p>
-        <h2>Backed by Wavelength Group&rsquo;s founders</h2>
-        <p>Wavelength Migration Services is part of Wavelength Group, founded in 1999 by Dr John Bethell and Claire Ponsford to give Australian health services an ethical, specialist workforce partner. More than 25 years on, they still lead the group together.</p>
-      </div>
-      <div class="team">
-{%- for p in team.leaders %}
-{% include "person-card.njk" %}
-{%- endfor %}
-      </div>
-    </div>
-  </section>
-
-  <section id="team" style="padding-top:72px">
+  <section id="team" style="padding-top:24px">
     <div class="wrap">
       <div class="sec-head" style="margin-bottom:0">
         <p class="eyebrow">Meet our team</p>
@@ -58,6 +43,22 @@ permalink: /about/index.html
     </div>
   </section>
 
+
+  <section id="leadership" style="padding-top:0">
+    <style>#leadership .pphoto{filter:grayscale(1)}</style>
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="eyebrow">Leadership</p>
+        <h2>Backed by Wavelength Group&rsquo;s founders</h2>
+        <p>Wavelength Migration Services is part of Wavelength Group, founded in 1999 by Dr John Bethell and Claire Ponsford to give Australian health services an ethical, specialist workforce partner. More than 25 years on, they still lead the group together.</p>
+      </div>
+      <div class="team">
+{%- for p in team.leaders %}
+{% include "person-card.njk" %}
+{%- endfor %}
+      </div>
+    </div>
+  </section>
 
   <!-- WHY -->
   <section id="why-us" class="band">
