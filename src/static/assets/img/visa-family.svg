@@ -36,8 +36,8 @@
   <!-- plane climbing -->
   <g transform="translate(250 150) rotate(-14)">
     <path d="M0 22 C40 14 160 10 230 14 C250 15 262 20 262 26 C262 32 250 36 230 36 L40 38 C18 38 4 32 0 22Z" fill="#E8F1F2"/>
-    <path d="M100 26 L150 -40 L176 -40 L150 26Z" fill="#CFE2E4"/>
-    <path d="M110 34 L150 84 L170 84 L150 34Z" fill="#B9D3D6"/>
+    <path d="M178 24 L122 -40 L98 -40 L132 24Z" fill="#CFE2E4"/>
+    <path d="M170 34 L118 84 L98 84 L128 34Z" fill="#B9D3D6"/>
     <path d="M14 22 L-6 -18 L14 -18 L44 18Z" fill="#00B9B5"/>
     <g fill="#10171F" opacity=".55">
       <circle cx="180" cy="22" r="3"/><circle cx="166" cy="22" r="3"/><circle cx="152" cy="22" r="3"/><circle cx="138" cy="22" r="3"/><circle cx="124" cy="22" r="3"/><circle cx="96" cy="22" r="3"/><circle cx="82" cy="22" r="3"/><circle cx="68" cy="22" r="3"/>
