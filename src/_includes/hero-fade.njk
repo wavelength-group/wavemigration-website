@@ -1,0 +1,6 @@
+<style>
+  /* Homepage/page hero image: soft left-to-right fade (Nov 2026). Single mask layer + bottom overlay, so no mask compositing (which Safari ignored, leaving a hard edge). */
+  .hero-bg::before{width:68%;background-position:right center;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.06) 12%,rgba(0,0,0,.22) 26%,rgba(0,0,0,.5) 42%,rgba(0,0,0,.8) 58%,#000 74%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.06) 12%,rgba(0,0,0,.22) 26%,rgba(0,0,0,.5) 42%,rgba(0,0,0,.8) 58%,#000 74%);-webkit-mask-composite:source-over;mask-composite:add}
+  .hero-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(to bottom,transparent,var(--ground))}
+  @media (max-width:760px){.hero-bg::before{width:100%}}
+</style>
