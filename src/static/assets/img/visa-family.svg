@@ -44,10 +44,8 @@
     </g>
     <path d="M232 18 C244 18 254 21 258 25 L236 25Z" fill="#10171F" opacity=".6"/>
   </g>
-  <path d="M60 268 C150 240 200 224 262 198" stroke="#E8F1F2" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12" opacity=".45" fill="none"/>
   <!-- window frame mullions -->
   <g fill="#0C1218">
-    <rect x="0" y="0" width="800" height="14"/>
     <rect x="262" y="0" width="12" height="430"/>
     <rect x="530" y="0" width="12" height="430"/>
     <rect x="0" y="426" width="800" height="10"/>
