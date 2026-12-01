@@ -1,7 +1,7 @@
 ---
 layout: page.njk
 title: Our Services
-description: "Medical registration in Australia and NZ, specialist college applications, Medicare provider numbers and visas for health professionals and employers."
+description: "Medical registration in Australia and NZ, specialist college applications, Medicare provider numbers and Australian visas for health professionals and employers."
 permalink: /services/index.html
 ---
   <section class="page-head">
@@ -14,7 +14,9 @@ permalink: /services/index.html
   <section style="padding-top:56px">
     <div class="wrap">
       <div class="svc-cards">
-        {%- for s in services.items %}
+        {%- set visaFirst = [] %}{%- for s in services.items %}{% if s.slug == "australian-visas-migration" %}{% set visaFirst = (visaFirst.push(s), visaFirst) %}{% endif %}{% endfor %}
+        {%- for s in services.items %}{% if s.slug != "australian-visas-migration" %}{% set visaFirst = (visaFirst.push(s), visaFirst) %}{% endif %}{% endfor %}
+        {%- for s in visaFirst %}
         <a class="svc-card" href="/services/{{ s.slug }}/">
           <h2>{{ s.title }}</h2>
           <p>{{ s.card or s.summary }}</p>
