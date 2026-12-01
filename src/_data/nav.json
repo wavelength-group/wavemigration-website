@@ -4,11 +4,11 @@
     {
       "label": "Our Services", "url": "/services/",
       "children": [
+        { "label": "Australian Visas & Migration", "url": "/services/australian-visas-migration/" },
         { "label": "Australian Medical Registration", "url": "/services/australian-medical-registration/" },
         { "label": "New Zealand Medical Registration", "url": "/services/new-zealand-medical-registration/" },
         { "label": "Specialist College Applications", "url": "/services/specialist-college-applications/" },
         { "label": "Medicare & Provider Numbers", "url": "/services/medicare-provider-numbers/" },
-        { "label": "Australian Visas & Migration", "url": "/services/australian-visas-migration/" },
         { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" }
       ]
     },
