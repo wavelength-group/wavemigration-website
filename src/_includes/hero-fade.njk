@@ -18,3 +18,8 @@
   .page-head.has-photo .wrap{position:relative;z-index:1}
   @media (max-width:760px){.page-head.has-photo::before{width:100%;opacity:.18}}
 </style>
+<style>
+  /* photo-fit: show the whole photo height (zoomed out) instead of cropping to the box width. Left fade is baked into the image. */
+  .page-head.has-photo.photo-fit::before{background-size:auto 100%}
+  @media (max-width:760px){.page-head.has-photo.photo-fit::before{background-size:cover}}
+</style>
