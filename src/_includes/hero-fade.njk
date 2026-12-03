@@ -4,3 +4,10 @@
   .hero-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(to bottom,transparent,var(--ground))}
   @media (max-width:760px){.hero-bg::before{width:100%}}
 </style>
+<style>
+  /* Homepage "Five steps" section: faded meeting photo behind the heading, same treatment as the hero (Dec 2026). Bottom fade is baked into the image's transparency. */
+  section#approach{position:relative;overflow:hidden}
+  section#approach::before{content:"";position:absolute;top:0;right:0;width:60%;aspect-ratio:4/3;background:url(/assets/img/approach-meeting.webp) right top/100% auto no-repeat;opacity:.26;filter:grayscale(1);pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.06) 12%,rgba(0,0,0,.22) 26%,rgba(0,0,0,.5) 42%,rgba(0,0,0,.8) 58%,#000 74%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.06) 12%,rgba(0,0,0,.22) 26%,rgba(0,0,0,.5) 42%,rgba(0,0,0,.8) 58%,#000 74%)}
+  section#approach .wrap{position:relative;z-index:1}
+  @media (max-width:760px){section#approach::before{width:100%;opacity:.18}}
+</style>
