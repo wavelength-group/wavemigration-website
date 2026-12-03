@@ -11,3 +11,10 @@
   section#approach .wrap{position:relative;z-index:1}
   @media (max-width:760px){section#approach::before{width:100%;opacity:.18}}
 </style>
+<style>
+  /* Inner page headings with a faded photo on the right, same treatment as the homepage hero (Dec 2026). Use: class="page-head has-photo" style="--photo:url(...)" */
+  .page-head.has-photo{position:relative;overflow:hidden}
+  .page-head.has-photo::before{content:"";position:absolute;top:0;right:0;bottom:0;width:60%;background:var(--photo) right center/cover no-repeat;opacity:.26;filter:grayscale(1);pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.06) 12%,rgba(0,0,0,.22) 26%,rgba(0,0,0,.5) 42%,rgba(0,0,0,.8) 58%,#000 74%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.06) 12%,rgba(0,0,0,.22) 26%,rgba(0,0,0,.5) 42%,rgba(0,0,0,.8) 58%,#000 74%)}
+  .page-head.has-photo .wrap{position:relative;z-index:1}
+  @media (max-width:760px){.page-head.has-photo::before{width:100%;opacity:.18}}
+</style>
