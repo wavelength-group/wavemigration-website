@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "slug": "sponsorship-nominations",
+      "title": "Standard Business Sponsorship & Nominations",
+      "summary": "Become an approved sponsor and nominate the skilled overseas workers your business needs, including nomination transfers for existing visa holders.",
+      "sections": [
+        {
+          "id": "sbs",
+          "h": "Standard Business Sponsorship (SBS)",
+          "p": [
+            "Need help becoming an approved sponsor? We guide Australian businesses through the Standard Business Sponsorship (SBS) process so you can bring skilled overseas workers onto your team. We handle the paperwork and compliance steps clearly and smoothly, letting you stay focused on running your business while setting up your pathway to hire qualified international talent."
+          ]
+        },
+        {
+          "id": "nominations",
+          "h": "Nominations and nomination transfers of prospective employees",
+          "p": [
+            "Already approved as a sponsor and hiring someone outside of Australia or already in Australia? We also help businesses lodge new nominations for qualified overseas workers and manage nomination transfers when bringing existing visa holders over to your organisation. We keep the process straightforward so you can onboard skilled staff with confidence."
+          ]
+        }
+      ],
+      "points": [
+        "Standard Business Sponsorship applications",
+        "New nominations for overseas workers",
+        "Nomination transfers for existing visa holders",
+        "Workers outside Australia or already in Australia"
+      ]
+    },
+    {
+      "slug": "right-to-work-vevo",
+      "title": "Right to Work & Bulk VEVO Checks",
+      "summary": "Verify every worker's visa status and work conditions through VEVO, with periodic re-checks and an audit-ready record.",
+      "sections": [
+        {
+          "id": "vevo",
+          "h": "Right to Work & Bulk VEVO Checks",
+          "p": [
+            "Protect your business from the risks of employing non-citizens without valid work rights through our Right to Work and Bulk VEVO Check services. We verify each worker's visa status, subclass, expiry date and specific work conditions, such as hour limits or occupation restrictions, directly through the Visa Entitlement Verification Online (VEVO) system.",
+            "To keep your business safeguarded against unexpected status changes, we also manage periodic re-checks (recommended every three months or ahead of key expiry dates) and maintain a defensible audit trail of VEVO transaction IDs, verification dates and sign-offs, so your records are always ready when needed."
+          ]
+        }
+      ],
+      "points": [
+        "Visa status, subclass and expiry date checks",
+        "Work conditions, such as hour limits or occupation restrictions",
+        "Periodic re-checks ahead of key expiry dates",
+        "Audit trail of VEVO transaction IDs, dates and sign-offs"
+      ]
+    },
+    {
+      "slug": "sponsorship-compliance",
+      "title": "Sponsorship Compliance Services",
+      "summary": "Meet your ongoing sponsorship obligations with confidence, from pay and conditions to 28-day reporting, and stay audit-ready.",
+      "sections": [
+        {
+          "id": "compliance",
+          "h": "Sponsorship Compliance Services",
+          "p": [
+            "Once approved, staying compliant with your sponsorship obligations is essential to protecting your business. Our compliance services help you meet every requirement with confidence, from ensuring sponsored workers stay within their nominated occupation and written contract, to matching pay and conditions with Australian standards and covering required sponsorship, travel or removal costs.",
+            "We also assist with timely 28-day reporting for changes in employment, duties or business structure, while keeping your records audit-ready for Department of Home Affairs and Australian Border Force monitoring."
+          ]
+        }
+      ],
+      "points": [
+        "Nominated occupation and written contract checks",
+        "Pay and conditions in line with Australian standards",
+        "Sponsorship, travel and removal cost obligations",
+        "28-day reporting of changes",
+        "Audit-ready records for Home Affairs and ABF monitoring"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+---
+layout: page.njk
+pagination:
+  data: corporate.items
+  size: 1
+  alias: cs
+permalink: "/corporate-services/{{ cs.slug }}/index.html"
+eleventyComputed:
+  title: "{{ cs.title }}"
+  description: "{{ cs.summary }}"
+---
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="/corporate-services/">Corporate services</a> &nbsp;/&nbsp; {{ cs.title }}</p>
+      <h1>{{ cs.title }}</h1>
+      <p class="lead">{{ cs.summary }}</p>
+    </div>
+  </section>
+  <section style="padding-top:56px">
+    <div class="wrap split-2">
+      <div class="prose-block">
+        {%- for sec in cs.sections %}
+        <h2 id="{{ sec.id }}" style="scroll-margin-top:100px">{{ sec.h }}</h2>
+        {%- for para in sec.p %}
+        <p>{{ para }}</p>
+        {%- endfor %}
+        {%- endfor %}
+        <p class="fine-note">General information only, not migration or legal advice. Sponsorship requirements change, so contact us for advice on your circumstances.</p>
+      </div>
+      <aside class="side-card">
+        <h3>Includes</h3>
+        <ul>
+          {%- for pt in cs.points %}
+          <li>{{ pt }}</li>
+          {%- endfor %}
+        </ul>
+        <a href="/contact/" class="btn btn-primary">Make an enquiry</a>
+      </aside>
+    </div>
+  </section>
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:24px"><h2 style="font-size:1.5rem">Other corporate services</h2></div>
+      <div class="svc-cards">
+        {%- for s in corporate.items %}{% if s.slug != cs.slug %}
+        <a class="svc-card" href="/corporate-services/{{ s.slug }}/">
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.summary }}</p>
+          <span class="go">Read more &rarr;</span>
+        </a>
+        {%- endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+{% include "cta-band.njk" %}

@@ -10,4 +10,7 @@ eleventyExcludeFromCollections: true
 {%- for s in services.items %}{% if loop.index0 > 0 %}
   <url><loc>https://wavemigrationservices.com/services/{{ s.slug }}/</loc></url>
 {%- endif %}{% endfor %}
+{%- for s in corporate.items %}{% if loop.index0 > 0 %}
+  <url><loc>https://wavemigrationservices.com/corporate-services/{{ s.slug }}/</loc></url>
+{%- endif %}{% endfor %}
 </urlset>

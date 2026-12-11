@@ -2,7 +2,7 @@
   "items": [
     { "label": "Home", "url": "/" },
     {
-      "label": "Our Services", "url": "/services/",
+      "label": "Individual Services", "url": "/services/",
       "children": [
         { "label": "Australian Visas & Migration", "url": "/services/australian-visas-migration/" },
         { "label": "Australian Medical Registration", "url": "/services/australian-medical-registration/" },
@@ -10,6 +10,15 @@
         { "label": "Specialist College Applications", "url": "/services/specialist-college-applications/" },
         { "label": "Medicare & Provider Numbers", "url": "/services/medicare-provider-numbers/" },
         { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" }
+      ]
+    },
+    {
+      "label": "Corporate Services", "url": "/corporate-services/",
+      "children": [
+        { "label": "Standard Business Sponsorship", "url": "/corporate-services/sponsorship-nominations/#sbs" },
+        { "label": "Nominating an Employee", "url": "/corporate-services/sponsorship-nominations/#nominations" },
+        { "label": "Right to Work & Bulk VEVO Checks", "url": "/corporate-services/right-to-work-vevo/" },
+        { "label": "Sponsorship Compliance Services", "url": "/corporate-services/sponsorship-compliance/" }
       ]
     },
     {

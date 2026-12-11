@@ -1,0 +1,34 @@
+---
+layout: page.njk
+title: Corporate Services
+description: "Standard Business Sponsorship, nominations, Right to Work and bulk VEVO checks, and sponsorship compliance for Australian employers."
+permalink: /corporate-services/index.html
+---
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Corporate services</p>
+      <h1>Sponsorship, nominations and compliance for employers</h1>
+      <p class="lead">From becoming an approved sponsor to checking work rights and meeting your ongoing obligations, our registered migration agents help Australian businesses employ overseas workers with confidence.</p>
+    </div>
+  </section>
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="svc-cards">
+        {%- for s in corporate.items %}
+        <a class="svc-card" href="/corporate-services/{{ s.slug }}/">
+          <h2>{{ s.title }}</h2>
+          <p>{{ s.summary }}</p>
+          <span class="go">Read more &rarr;</span>
+        </a>
+        {%- endfor %}
+      </div>
+      <div class="callout">
+        <span class="callout-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg></span>
+        <div>
+          <p>Recruiting doctors or other health professionals from overseas? Our team also manages their registration, specialist college and Medicare applications alongside sponsorship and visas.</p>
+          <a href="/who-we-help/healthcare-employers/" class="btn btn-primary">Support for healthcare employers</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% include "cta-band.njk" %}
