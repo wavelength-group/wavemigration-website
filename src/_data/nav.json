@@ -1,36 +1,30 @@
 {
   "items": [
-    { "label": "Home", "url": "/" },
     {
-      "label": "Individual Services", "url": "/services/",
-      "children": [
-        { "label": "Australian Visas & Migration", "url": "/services/australian-visas-migration/" },
-        { "label": "Australian Medical Registration", "url": "/services/australian-medical-registration/" },
-        { "label": "New Zealand Medical Registration", "url": "/services/new-zealand-medical-registration/" },
-        { "label": "Specialist College Applications", "url": "/services/specialist-college-applications/" },
-        { "label": "Medicare & Provider Numbers", "url": "/services/medicare-provider-numbers/" },
-        { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" }
-      ]
-    },
-    {
-      "label": "Corporate Services", "url": "/corporate-services/",
-      "children": [
-        { "label": "Standard Business Sponsorship", "url": "/corporate-services/sponsorship-nominations/#sbs" },
-        { "label": "Nominating an Employee", "url": "/corporate-services/sponsorship-nominations/#nominations" },
-        { "label": "Right to Work & Bulk VEVO Checks", "url": "/corporate-services/right-to-work-vevo/" },
-        { "label": "Sponsorship Compliance Services", "url": "/corporate-services/sponsorship-compliance/" }
-      ]
-    },
-    {
-      "label": "Who We Help", "url": "/who-we-help/",
+      "label": "Individuals", "url": "/services/",
       "children": [
         { "label": "Healthcare Professionals", "url": "/who-we-help/healthcare-professionals/" },
-        { "label": "Healthcare Employers", "url": "/who-we-help/healthcare-employers/" },
-        { "label": "Visa Support", "url": "/who-we-help/visa-support/" },
+        { "label": "Visas & Migration", "url": "/services/australian-visas-migration/" },
+        { "label": "AHPRA Registration", "url": "/services/australian-medical-registration/" },
+        { "label": "NZ Registration (MCNZ)", "url": "/services/new-zealand-medical-registration/" },
+        { "label": "Specialist Colleges", "url": "/services/specialist-college-applications/" },
+        { "label": "Medicare", "url": "/services/medicare-provider-numbers/" },
+        { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" },
+        { "label": "Visa Support (non-healthcare)", "url": "/who-we-help/visa-support/" },
         { "label": "Book a Visa Consultation", "url": "/book-a-consultation/" }
       ]
     },
-    { "label": "About Us", "url": "/about/" },
+    {
+      "label": "Employers", "url": "/corporate-services/",
+      "children": [
+        { "label": "Healthcare Employers", "url": "/who-we-help/healthcare-employers/" },
+        { "label": "Business Sponsorship", "url": "/corporate-services/sponsorship-nominations/#sbs" },
+        { "label": "Nominations", "url": "/corporate-services/sponsorship-nominations/#nominations" },
+        { "label": "Right to Work & VEVO", "url": "/corporate-services/right-to-work-vevo/" },
+        { "label": "Sponsor Compliance", "url": "/corporate-services/sponsorship-compliance/" }
+      ]
+    },
+    { "label": "About", "url": "/about/" },
     {
       "label": "Resources", "url": "/resources/",
       "children": [
@@ -39,12 +33,6 @@
         { "label": "News & Updates", "url": "/blog/" }
       ]
     },
-    {
-      "label": "Contact Us", "url": "/contact/",
-      "children": [
-        { "label": "Make an Enquiry", "url": "/contact/" },
-        { "label": "Book a Visa Consultation", "url": "/book-a-consultation/" }
-      ]
-    }
+    { "label": "Contact", "url": "/contact/" }
   ]
 }
