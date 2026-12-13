@@ -24,7 +24,16 @@
         { "label": "Sponsor Compliance", "url": "/corporate-services/sponsorship-compliance/" }
       ]
     },
-    { "label": "About", "url": "/about/" },
+    {
+      "label": "About", "url": "/about/",
+      "children": [
+        { "label": "Our Story", "url": "/about/#about-us" },
+        { "label": "Leadership", "url": "/about/#leadership" },
+        { "label": "Our Team", "url": "/about/#team" },
+        { "label": "Why Choose Us", "url": "/about/#why-us" },
+        { "label": "Testimonials", "url": "/about/#testimonials" }
+      ]
+    },
     {
       "label": "Resources", "url": "/resources/",
       "children": [
