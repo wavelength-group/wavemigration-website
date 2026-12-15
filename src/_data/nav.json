@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "label": "Employers", "url": "/corporate-services/",
+      "children": [
+        { "label": "Healthcare Employers", "url": "/who-we-help/healthcare-employers/" },
+        { "label": "Business Sponsorship", "url": "/corporate-services/sponsorship-nominations/#sbs" },
+        { "label": "Nominations", "url": "/corporate-services/sponsorship-nominations/#nominations" },
+        { "label": "Right to Work & VEVO", "url": "/corporate-services/right-to-work-vevo/" },
+        { "label": "Sponsor Compliance", "url": "/corporate-services/sponsorship-compliance/" }
+      ]
+    },
+    {
       "label": "Individuals", "url": "/services/",
       "children": [
         { "label": "Healthcare Professionals", "url": "/who-we-help/healthcare-professionals/" },
@@ -9,16 +19,6 @@
         { "label": "Specialist Colleges", "url": "/services/specialist-college-applications/" },
         { "label": "Medicare", "url": "/services/medicare-provider-numbers/" },
         { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" }
-      ]
-    },
-    {
-      "label": "Employers", "url": "/corporate-services/",
-      "children": [
-        { "label": "Healthcare Employers", "url": "/who-we-help/healthcare-employers/" },
-        { "label": "Business Sponsorship", "url": "/corporate-services/sponsorship-nominations/#sbs" },
-        { "label": "Nominations", "url": "/corporate-services/sponsorship-nominations/#nominations" },
-        { "label": "Right to Work & VEVO", "url": "/corporate-services/right-to-work-vevo/" },
-        { "label": "Sponsor Compliance", "url": "/corporate-services/sponsorship-compliance/" }
       ]
     },
     {
