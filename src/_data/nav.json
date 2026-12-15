@@ -12,15 +12,6 @@
       ]
     },
     {
-      "label": "Visas", "url": "/visas/",
-      "children": [
-        { "label": "Visas & Migration", "url": "/services/australian-visas-migration/" },
-        { "label": "Visa Support (non-healthcare)", "url": "/who-we-help/visa-support/" },
-        { "label": "Book a Visa Consultation", "url": "/book-a-consultation/" },
-        { "label": "Our Migration Agents", "url": "/visas/#agents" }
-      ]
-    },
-    {
       "label": "Employers", "url": "/corporate-services/",
       "children": [
         { "label": "Healthcare Employers", "url": "/who-we-help/healthcare-employers/" },
@@ -28,6 +19,15 @@
         { "label": "Nominations", "url": "/corporate-services/sponsorship-nominations/#nominations" },
         { "label": "Right to Work & VEVO", "url": "/corporate-services/right-to-work-vevo/" },
         { "label": "Sponsor Compliance", "url": "/corporate-services/sponsorship-compliance/" }
+      ]
+    },
+    {
+      "label": "Visas", "url": "/visas/",
+      "children": [
+        { "label": "Visas & Migration", "url": "/services/australian-visas-migration/" },
+        { "label": "Visa Support (non-healthcare)", "url": "/who-we-help/visa-support/" },
+        { "label": "Book a Visa Consultation", "url": "/book-a-consultation/" },
+        { "label": "Our Migration Agents", "url": "/visas/#agents" }
       ]
     },
     {
