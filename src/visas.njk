@@ -1,0 +1,54 @@
+---
+layout: page.njk
+title: Visas
+description: "Australian visas for doctors, health professionals, their families and other skilled workers, from MARA-registered migration agents. Book a visa consultation online."
+permalink: /visas/index.html
+---
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Visas</p>
+      <h1>Australian visas, handled by registered migration agents</h1>
+      <p class="lead">Whether you&rsquo;re a doctor moving with your family, another skilled professional or an employer sponsoring staff, our MARA-registered migration agents advise on your options and manage your application from start to finish.</p>
+    </div>
+  </section>
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="svc-cards">
+        <a class="svc-card" href="/services/australian-visas-migration/">
+          <h2>Visas &amp; Migration for Healthcare</h2>
+          <p>Skills in Demand (482), Employer Nomination Scheme (186) and family visas for doctors and health professionals, managed alongside your registration.</p>
+          <span class="go">Read more &rarr;</span>
+        </a>
+        <a class="svc-card" href="/who-we-help/visa-support/">
+          <h2>Visa Support (non-healthcare)</h2>
+          <p>Employer-sponsored, skilled, regional, short-term and family visas for individuals, families and businesses outside healthcare.</p>
+          <span class="go">Read more &rarr;</span>
+        </a>
+        <a class="svc-card" href="/book-a-consultation/">
+          <h2>Book a Visa Consultation</h2>
+          <p>A one-on-one, {{ booking.duration | replace(" minutes", "-minute") }} video consultation with a registered migration agent for {{ booking.price }}. Book and pay online.</p>
+          <span class="go">Book now &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="agents" style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="eyebrow">Our migration agents</p>
+        <h2>Meet your registered migration agents</h2>
+        <p>Our agents are registered with the Office of the Migration Agents Registration Authority (OMARA) and bound by the Code of Conduct for registered migration agents.</p>
+      </div>
+      <div class="team">
+{%- for p in team.members %}{% if "MARN" in p.role %}
+{% include "person-card.njk" %}
+{%- endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">{% include "consult-box.njk" %}</div>
+  </section>
+{% include "cta-band.njk" %}
