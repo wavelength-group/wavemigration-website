@@ -41,7 +41,7 @@
       ]
     },
     {
-      "label": "Contact & Resources", "url": "/contact/",
+      "label": "Resources", "url": "/resources/",
       "children": [
         { "label": "Contact Us", "url": "/contact/" },
         { "label": "Guides & Resources", "url": "/resources/#guides" },
