@@ -12,7 +12,7 @@
         <a class="nav-top" href="{{ item.url }}"{% if active %} aria-current="true"{% endif %}>{{ item.label }} <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
         <div class="sub">
           {%- for c in item.children %}
-          <a href="{{ c.url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.label }}</a>
+          <a href="{{ c.url }}"{% if c.external %} target="_blank" rel="noopener"{% endif %}{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.label }}</a>
           {%- endfor %}
         </div>
       </div>

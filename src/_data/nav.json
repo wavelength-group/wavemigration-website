@@ -18,13 +18,13 @@
         { "label": "NZ Registration (MCNZ)", "url": "/services/new-zealand-medical-registration/" },
         { "label": "Specialist Colleges", "url": "/services/specialist-college-applications/" },
         { "label": "Medicare", "url": "/services/medicare-provider-numbers/" },
-        { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" }
+        { "label": "Nurses & Other Professions", "url": "/services/nurses-other-professions/" },
+        { "label": "Visas & Migration", "url": "/services/australian-visas-migration/" }
       ]
     },
     {
       "label": "Visas", "url": "/visas/",
       "children": [
-        { "label": "Visas & Migration", "url": "/services/australian-visas-migration/" },
         { "label": "Visa Support (non-healthcare)", "url": "/who-we-help/visa-support/" },
         { "label": "Book a Visa Consultation", "url": "/book-a-consultation/" },
         { "label": "Our Migration Agents", "url": "/visas/#agents" }
@@ -44,6 +44,7 @@
       "label": "Resources", "url": "/resources/",
       "children": [
         { "label": "Contact Us", "url": "/contact/" },
+        { "label": "Secure Client Portal", "url": "https://wave.mmportal.cloud", "external": true },
         { "label": "Guides & Resources", "url": "/resources/#guides" },
         { "label": "Frequently Asked Questions", "url": "/resources/#faqs" },
         { "label": "News & Updates", "url": "/blog/" }
