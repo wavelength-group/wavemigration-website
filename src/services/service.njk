@@ -12,7 +12,8 @@ eleventyComputed:
   {%- if svc.slug == "specialist-college-applications" %}
 {% include "college-body.njk" %}
   {%- else %}
-  <section class="page-head">
+  {%- set pp = {"australian-medical-registration": "people-doctor-desk", "new-zealand-medical-registration": "people-nurse", "specialist-college-applications": "people-doctor-presenting", "medicare-provider-numbers": "people-gp-desk", "australian-visas-migration": "people-consultation", "nurses-other-professions": "people-female-gp"} -%}
+  <section class="page-head has-photo" style="--photo:url(/assets/img/{{ pp[svc.slug] or 'people-gp-patient' }}.webp)">
     <div class="wrap">
       <p class="crumbs"><a href="/services/">Individual services</a> &nbsp;/&nbsp; {{ svc.title }}</p>
       <h1>{{ svc.title }}</h1>

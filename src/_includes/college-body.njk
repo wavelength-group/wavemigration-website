@@ -15,7 +15,8 @@
 {%- set so = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' -%}
 {%- set arrow = '<span class="k-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' -%}
 {%- set tickSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 12 4 4 8-8"/></svg>' -%}
-  <section class="page-head">
+  {%- set pp = {"australian-medical-registration": "people-doctor-desk", "new-zealand-medical-registration": "people-nurse", "specialist-college-applications": "people-doctor-presenting", "medicare-provider-numbers": "people-gp-desk", "australian-visas-migration": "people-consultation", "nurses-other-professions": "people-female-gp"} -%}
+  <section class="page-head has-photo" style="--photo:url(/assets/img/{{ pp[svc.slug] or 'people-gp-patient' }}.webp)">
     <div class="wrap">
       <p class="crumbs"><a href="/services/">Individual services</a> &nbsp;/&nbsp; {{ svc.title }}</p>
       <h1>Your specialist career in Australia starts here.</h1>

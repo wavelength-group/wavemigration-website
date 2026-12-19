@@ -9,7 +9,8 @@ eleventyComputed:
   title: "{{ cs.title }}"
   description: "{{ cs.summary }}"
 ---
-  <section class="page-head">
+  {%- set pp = {"sponsorship-nominations": "people-surgeon", "right-to-work-vevo": "people-emergency-doctor", "sponsorship-compliance": "people-team-meeting"} -%}
+  <section class="page-head has-photo" style="--photo:url(/assets/img/{{ pp[cs.slug] or 'people-gp-patient' }}.webp)">
     <div class="wrap">
       <p class="crumbs"><a href="/corporate-services/">Corporate services</a> &nbsp;/&nbsp; {{ cs.title }}</p>
       <h1>{{ cs.title }}</h1>
